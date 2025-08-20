@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Curvas de nivel - Ejercicios 1 a 5</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .step {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: .5rem;
+            padding: .75rem 1rem;
+        }
+
+        .mono {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+            white-space: pre-wrap;
+        }
+
+        .k-badge {
+            font-size: .9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-4">
+        <header class="mb-4">
+            <h1 class="h3 mb-1">Líneas y curvas de nivel</h1>
+            <p class="text-muted mb-0">Valores de k: -6, 0, 6, 12</p>
+        </header>
+
+        <!-- ===== EJERCICIO 1 ===== -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <strong>Ejercicio 1:</strong> f(x,y) = 6 - 3x - 2y
+                <span class="badge bg-secondary k-badge ms-2">k = -6, 0, 6, 12</span>
+            </div>
+            <div class="card-body">
+                <div class="step mono mb-3">
+                    6 - 3x - 2y = k
+                    -3x - 2y = k - 6
+                    3x + 2y = 6 - k
+                    3x + 2y + (k - 6) = 0
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>k</th>
+                                <th>Ecuación de la recta</th>
+                                <th>Si x = 0 (punto sobre eje y)</th>
+                                <th>Si y = 0 (punto sobre eje x)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>-6</td>
+                                <td>3x + 2y = 12</td>
+                                <td>2y = 12 → y = 6 → (0, 6)</td>
+                                <td>3x = 12 → x = 4 → (4, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>0</td>
+                                <td>3x + 2y = 6</td>
+                                <td>2y = 6 → y = 3 → (0, 3)</td>
+                                <td>3x = 6 → x = 2 → (2, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>3x + 2y = 0</td>
+                                <td>2y = 0 → y = 0 → (0, 0)</td>
+                                <td>3x = 0 → x = 0 → (0, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>3x + 2y = -6</td>
+                                <td>2y = -6 → y = -3 → (0, -3)</td>
+                                <td>3x = -6 → x = -2 → (-2, 0)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Imagen de la gráfica -->
+                <div class="text-center">
+                    <img src="img/curvas_nivel_corr_1.png" alt="Gráfica Ejercicio 1" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== EJERCICIO 2 ===== -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <strong>Ejercicio 2:</strong> f(x,y) = 10 - 4x - y
+                <span class="badge bg-secondary k-badge ms-2">k = -6, 0, 6, 12</span>
+            </div>
+            <div class="card-body">
+                <div class="step mono mb-3">
+                    10 - 4x - y = k
+                    -4x - y = k - 10
+                    4x + y = 10 - k
+                    4x + y + (k - 10) = 0
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>k</th>
+                                <th>Ecuación de la recta</th>
+                                <th>Si x = 0 (punto sobre eje y)</th>
+                                <th>Si y = 0 (punto sobre eje x)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>-6</td>
+                                <td>4x + y = 16</td>
+                                <td>y = 16 → (0, 16)</td>
+                                <td>4x = 16 → x = 4 → (4, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>0</td>
+                                <td>4x + y = 10</td>
+                                <td>y = 10 → (0, 10)</td>
+                                <td>4x = 10 → x = 2.5 → (2.5, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>4x + y = 4</td>
+                                <td>y = 4 → (0, 4)</td>
+                                <td>4x = 4 → x = 1 → (1, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>4x + y = -2</td>
+                                <td>y = -2 → (0, -2)</td>
+                                <td>4x = -2 → x = -0.5 → (-0.5, 0)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Imagen de la gráfica -->
+                <div class="text-center">
+                    <img src="img/curvas_nivel_corr_2.png" alt="Gráfica Ejercicio 1" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== EJERCICIO 3 ===== -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <strong>Ejercicio 3:</strong> f(x,y) = 8 - 2x - 3y
+                <span class="badge bg-secondary k-badge ms-2">k = -6, 0, 6, 12</span>
+            </div>
+            <div class="card-body">
+                <div class="step mono mb-3">
+                    8 - 2x - 3y = k
+                    -2x - 3y = k - 8
+                    2x + 3y = 8 - k
+                    2x + 3y + (k - 8) = 0
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>k</th>
+                                <th>Ecuación de la recta</th>
+                                <th>Si x = 0 (punto sobre eje y)</th>
+                                <th>Si y = 0 (punto sobre eje x)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>-6</td>
+                                <td>2x + 3y = 14</td>
+                                <td>3y = 14 → y = 14/3 → (0, 14/3)</td>
+                                <td>2x = 14 → x = 7 → (7, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>0</td>
+                                <td>2x + 3y = 8</td>
+                                <td>3y = 8 → y = 8/3 → (0, 8/3)</td>
+                                <td>2x = 8 → x = 4 → (4, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>2x + 3y = 2</td>
+                                <td>3y = 2 → y = 2/3 → (0, 2/3)</td>
+                                <td>2x = 2 → x = 1 → (1, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>2x + 3y = -4</td>
+                                <td>3y = -4 → y = -4/3 → (0, -4/3)</td>
+                                <td>2x = -4 → x = -2 → (-2, 0)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Imagen de la gráfica -->
+                <div class="text-center">
+                    <img src="img/curvas_nivel_corr_3.png" alt="Gráfica Ejercicio 1" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== EJERCICIO 4 ===== -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <strong>Ejercicio 4:</strong> f(x,y) = 5 - x - 4y
+                <span class="badge bg-secondary k-badge ms-2">k = -6, 0, 6, 12</span>
+            </div>
+            <div class="card-body">
+                <div class="step mono mb-3">
+                    5 - x - 4y = k
+                    -x - 4y = k - 5
+                    x + 4y = 5 - k
+                    x + 4y + (k - 5) = 0
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>k</th>
+                                <th>Ecuación de la recta</th>
+                                <th>Si x = 0 (punto sobre eje y)</th>
+                                <th>Si y = 0 (punto sobre eje x)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>-6</td>
+                                <td>x + 4y = 11</td>
+                                <td>4y = 11 → y = 11/4 → (0, 11/4)</td>
+                                <td>x = 11 → (11, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>0</td>
+                                <td>x + 4y = 5</td>
+                                <td>4y = 5 → y = 5/4 → (0, 5/4)</td>
+                                <td>x = 5 → (5, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>x + 4y = -1</td>
+                                <td>4y = -1 → y = -1/4 → (0, -1/4)</td>
+                                <td>x = -1 → (-1, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>x + 4y = -7</td>
+                                <td>4y = -7 → y = -7/4 → (0, -7/4)</td>
+                                <td>x = -7 → (-7, 0)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Imagen de la gráfica -->
+                <div class="text-center">
+                    <img src="img/curvas_nivel_corr_4.png" alt="Gráfica Ejercicio 1" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== EJERCICIO 5 ===== -->
+        <div class="card mb-5">
+            <div class="card-header">
+                <strong>Ejercicio 5:</strong> f(x,y) = 7 - 5x - y
+                <span class="badge bg-secondary k-badge ms-2">k = -6, 0, 6, 12</span>
+            </div>
+            <div class="card-body">
+                <div class="step mono mb-3">
+                    7 - 5x - y = k
+                    -5x - y = k - 7
+                    5x + y = 7 - k
+                    5x + y + (k - 7) = 0
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>k</th>
+                                <th>Ecuación de la recta</th>
+                                <th>Si x = 0 (punto sobre eje y)</th>
+                                <th>Si y = 0 (punto sobre eje x)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>-6</td>
+                                <td>5x + y = 13</td>
+                                <td>y = 13 → (0, 13)</td>
+                                <td>5x = 13 → x = 13/5 → (13/5, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>0</td>
+                                <td>5x + y = 7</td>
+                                <td>y = 7 → (0, 7)</td>
+                                <td>5x = 7 → x = 7/5 → (7/5, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>5x + y = 1</td>
+                                <td>y = 1 → (0, 1)</td>
+                                <td>5x = 1 → x = 1/5 → (1/5, 0)</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>5x + y = -5</td>
+                                <td>y = -5 → (0, -5)</td>
+                                <td>5x = -5 → x = -1 → (-1, 0)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Imagen de la gráfica -->
+                <div class="text-center">
+                    <img src="img/curvas_nivel_corr_5.png" alt="Gráfica Ejercicio 1" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+
+        <footer class="text-center text-muted pb-4">Fin de los ejercicios.</footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
